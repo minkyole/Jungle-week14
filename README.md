@@ -33,6 +33,7 @@
 ## 🔁 동작 흐름
 
 ```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart LR
     A[하이트맵 .r16 · PNG] --> B[청크 분할]
     B --> C[쿼드트리 + 프러스텀 컬링]
@@ -102,6 +103,7 @@ SlnGenerator.bat
 ## 구조
 
 ```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart LR
     Tools["Landscape 모드<br/>Sculpt · Paint · Manage"] --> HM["Heightmap"]
     Tools --> Splat["SplatMap 레이어"]
@@ -114,6 +116,7 @@ flowchart LR
 ```
 
 ```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
 classDiagram
     UMaterialInterface <|-- UMaterial
     UMaterialInterface <|-- UMaterialInstance
