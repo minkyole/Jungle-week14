@@ -21,12 +21,12 @@
 
 ## 🙋 내가 맡은 부분
 
-| | 기능 | 내용 |
+| | 기⁠능 | 내⁠용 |
 |:---:|---|---|
-| 🗻 | **데이터** | 하이트맵 로더(.r16 / 16bit PNG), 직렬화 |
-| 🧱 | **렌더링** | 청크 렌더링, Geomipmapping LOD + Stitching, LOD 모핑, 그림자 패스 포함 |
-| ✂️ | **컬링** | 청크 프러스텀 컬링 → 쿼드트리 |
-| 📊 | **에디터 · 통계** | 클릭 선택 · 아웃라인, `stat terrain`, GPU 메모리 통계 |
+| 🗻 | **데⁠이⁠터** | 하⁠이⁠트⁠맵 로⁠더(.r16 / 16bit PNG), 직⁠렬⁠화 |
+| 🧱 | **렌⁠더⁠링** | 청⁠크 렌⁠더⁠링, Geomipmapping LOD + Stitching, LOD 모⁠핑, 그⁠림⁠자 패⁠스 포⁠함 |
+| ✂️ | **컬⁠링** | 청⁠크 프⁠러⁠스⁠텀 컬⁠링 → 쿼⁠드⁠트⁠리 |
+| 📊 | **에⁠디⁠터 · 통⁠계** | 클⁠릭 선⁠택 · 아⁠웃⁠라⁠인, `stat terrain`, GPU 메⁠모⁠리 통⁠계 |
 
 > 📂 **주요 파일:** `Terrain.*`, `TerrainComponent.*`, `TerrainSubsystem.*`, `TerrainTypes.h`
 
@@ -53,9 +53,9 @@ SlnGenerator.bat
 
 ## 👥 팀
 
-| 팀원 | 내 커밋 |
+| 팀⁠원 | 내 커⁠밋 |
 |---|:---:|
-| Seokwon-Park, rlawhdrhs, 12e0hw, minkyole | 18개 (merge 제외) |
+| Seokwon-Park, rlawhdrhs, 12e0hw, minkyole | 18개 (merge 제⁠외) |
 
 > 🏷️ 최종 제출본: [v1.0](https://github.com/minkyole/Jungle-week14/releases/tag/v1.0)
 
