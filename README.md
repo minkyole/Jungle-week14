@@ -34,7 +34,7 @@
 
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
-flowchart LR
+flowchart TD
     A[하이트맵 .r16 · PNG] --> B[청크 분할]
     B --> C[쿼드트리 + 프러스텀 컬링]
     C --> D[카메라 거리로 LOD 선택]
