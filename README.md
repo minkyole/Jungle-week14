@@ -1,3 +1,70 @@
+<div align="center">
+
+# ⛰️ Week 14 · Terrain · Geomipmapping
+
+**하이트맵 지형 렌더링**
+
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![DirectX 11](https://img.shields.io/badge/DirectX_11-107C10?style=for-the-badge&logo=xbox&logoColor=white)
+![HLSL](https://img.shields.io/badge/HLSL-5E5E5E?style=for-the-badge)
+![ImGui](https://img.shields.io/badge/ImGui-1E1E1E?style=for-the-badge)
+
+*크래프톤 정글 게임테크랩 4기 · 14주차 · 팀 프로젝트*
+
+</div>
+
+---
+
+## 📖 소개
+
+하이트맵 지형(Landscape)과 폴리지 · 내비게이션을 만든 주차입니다. 저는 **지형 렌더링 코어(청크, LOD, 컬링)**를 맡았습니다.
+
+## 🙋 내가 맡은 부분
+
+| | 기능 | 내용 |
+|:---:|---|---|
+| 🗻 | **데이터** | 하이트맵 로더(.r16 / 16bit PNG), 직렬화 |
+| 🧱 | **렌더링** | 청크 렌더링, Geomipmapping LOD + Stitching, LOD 모핑, 그림자 패스 포함 |
+| ✂️ | **컬링** | 청크 프러스텀 컬링 → 쿼드트리 |
+| 📊 | **에디터 · 통계** | 클릭 선택 · 아웃라인, `stat terrain`, GPU 메모리 통계 |
+
+> 📂 **주요 파일:** `Terrain.*`, `TerrainComponent.*`, `TerrainSubsystem.*`, `TerrainTypes.h`
+
+## 🔁 동작 흐름
+
+```mermaid
+flowchart LR
+    A[하이트맵 .r16 · PNG] --> B[청크 분할]
+    B --> C[쿼드트리 + 프러스텀 컬링]
+    C --> D[카메라 거리로 LOD 선택]
+    D --> E[이웃 LOD와 Stitching]
+    E --> F[LOD 모핑]
+    F --> G[Base Pass · 그림자 Pass]
+```
+
+## 🚀 빌드 및 실행
+
+```bat
+SlnGenerator.bat
+```
+
+생성된 `Hitori.slnx`를 Visual Studio 2022로 열고 빌드합니다. (Windows · x64)
+
+## 👥 팀
+
+| 팀원 | 내 커밋 |
+|---|:---:|
+| Seokwon-Park, rlawhdrhs, 12e0hw, minkyole | 18개 (merge 제외) |
+
+> 🏷️ 최종 제출본: [v1.0](https://github.com/minkyole/Jungle-week14/releases/tag/v1.0)
+
+## 📄 원본 팀 README
+
+> 아래는 팀이 작성한 원본 README입니다.
+
+<details>
+<summary><b>펼쳐 보기</b></summary>
+
 # Techlab4_Week14_Team8 — 지형, 폴리지, 내비게이션, 머티리얼 구조
 
 > 크래프톤 정글 게임테크랩 4기 · 14주차 (2026-11-26 ~ 2026-12-03) · 8팀
@@ -62,3 +129,13 @@ classDiagram
 ## 저장소 이력
 
 이전: [Week13](https://github.com/Seokwon-Park/Techlab4_Week13_Team8) · 다음: [Week15](https://github.com/Seokwon-Park/Techlab4_Week15_Team7)
+
+</details>
+
+---
+
+<div align="center">
+
+[📚 전체 주차 보기 · Jungle-TechLab](https://github.com/minkyole/Jungle-TechLab)
+
+</div>
