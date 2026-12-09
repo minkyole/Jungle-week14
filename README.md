@@ -35,12 +35,12 @@
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart TD
-    A[하이트맵 .r16 · PNG] --> B[청크 분할]
-    B --> C[쿼드트리 + 프러스텀 컬링]
-    C --> D[카메라 거리로 LOD 선택]
-    D --> E[이웃 LOD와 Stitching]
+    A[하이트맵 .r16 ·<br/>PNG] --> B[청크 분할]
+    B --> C[쿼드트리 +<br/>프러스텀 컬링]
+    C --> D[카메라 거리로<br/>LOD 선택]
+    D --> E[이웃 LOD와<br/>Stitching]
     E --> F[LOD 모핑]
-    F --> G[Base Pass · 그림자 Pass]
+    F --> G[Base Pass ·<br/>그림자 Pass]
 ```
 
 ## 🚀 빌드 및 실행
